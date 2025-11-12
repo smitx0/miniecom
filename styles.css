@@ -1,0 +1,286 @@
+/* ===============================
+   Global Styling
+================================== */
+body {
+  font-family: 'Helvetica Neue', 'Nimbus Sans L', 'Helvetica', 'Arial', sans-serif;
+  margin: 0;
+  
+  background-color: #fefefe;
+  color: #111;
+  letter-spacing: 0.3px;
+}
+
+/* Smooth, minimal title styling */
+.page-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 300;
+  margin-bottom: 60px;
+  letter-spacing: 9px;
+  text-transform: uppercase;
+}
+
+/* ===============================
+   Grid Layout
+================================== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  justify-items: center;
+  padding: 0 20px;
+}
+
+/* ===============================
+   Product Card
+================================== */
+.product-card {
+  width: 280px;
+  height: 440px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 18px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   Image Section
+================================== */
+.image-wrapper {
+  width: 100%;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.image-wrapper img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+/* ===============================
+   Product Info
+================================== */
+.product-info {
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 6px 0 4px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.product-category {
+  font-size: 13px;
+  color: #888;
+  letter-spacing: 1px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.product-price {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 12px;
+  color: #111;
+}
+
+/* ===============================
+/* ===============================
+   Buttons — Modern Minimalist Style
+================================== */
+.add-to-cart,
+.shop-button {
+  display: inline-block;
+  padding: 10px 32px;
+  background-color: #fff;
+  color: #111;
+  border: 1.5px solid #111;
+  border-radius: 0;
+  text-transform: uppercase;
+  font-family: 'Helvetica Neue', 'Nimbus Sans L', sans-serif;
+  font-weight: 500;
+  letter-spacing: 2px;       /* ✅ Elegant spacing */
+  font-size: 13px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart:hover,
+.shop-button:hover {
+  background-color: #111;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+
+/* ===============================
+   Header & Cart Icon Styling
+================================== */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+  
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.header-nav a {
+  margin: 0 10px;
+  color: #111;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 3px;     
+  text-transform: uppercase;
+  font-family: 'Helvetica Neue', 'Nimbus Sans L', sans-serif;
+}
+
+.header-nav a:hover {
+  text-decoration: underline;
+}
+
+.user-greet {
+  color: #555;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Cart Icon */
+.cart-link {
+  position: relative;
+  display: inline-block;
+  font-size: 20px;
+  color: #111;
+  text-decoration: none;
+}
+
+.cart-link:hover {
+  color: #444;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background-color: #111;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  padding: 2px 6px;
+  min-width: 18px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.search-bar {
+  width: 60%;
+  max-width: 400px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  background: transparent;
+  font-size: 15px;
+  letter-spacing: 2px;
+  font-family: 'Helvetica Neue', 'Nimbus Sans L', sans-serif;
+  text-transform: uppercase;
+  color: #111;
+  outline: none;
+  padding: 8px 2px;
+  transition: border-color 0.3s ease;
+}
+
+.search-bar::placeholder {
+  color: #999;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.search-bar:focus {
+  border-bottom: 1px solid #111;
+}
+
+/* ===============================
+   Custom File Upload Button
+================================== */
+.file-upload-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-family: 'Helvetica Neue', 'Nimbus Sans L', sans-serif;
+  margin: 20px 0;
+}
+
+.custom-file-upload {
+  display: inline-block;
+  background-color: #fff;
+  color: #111;
+  border: 1.5px solid #111;
+  padding: 10px 28px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-file-upload:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Hide the ugly default input */
+#file-upload {
+  display: none;
+}
+
+#file-chosen {
+  color: #777;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+textarea{
+  resize: none;
+}
